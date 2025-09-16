@@ -1,0 +1,171 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+.meeting {
+    margin-top: 140px;
+    font-family: "Lexend", sans-serif;
+    display: flex;
+}
+
+.meeting_text {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    background-color: #0c6da5;
+    height: 506.5px;
+    justify-content: center;
+}
+
+.meeting_text>span {
+    font-size: 1.3rem;
+    background-color: #fff;
+    color: #0c6da5;
+    width: 44%;
+    text-align: center;
+    height: 40px;
+    line-height: 40px;
+    border-radius: 4px;
+}
+
+.meeting_text>h2 {
+    font-size: 2.5rem;
+    width: 70%;
+    color: rgb(210, 210, 210);
+}
+
+.meeting_text>h2,
+.meeting_text>span {
+    margin-left: 35px;
+}
+
+
+
+
+.therapySession_div {
+    width: 50%;
+}
+
+.therapySession_img {
+    width: 100%;
+}
+
+
+@media (max-width: 1450px) {
+    .meeting_text {
+        height: 382px;
+    }
+
+    .therapySession_img {
+        width: 760px;
+        height: 382px;
+    }
+
+}
+
+
+@media (max-width: 1403px) {
+    .meetingImg>img {
+        width: 760px;
+    }
+
+
+
+    .meeting_text>h2 {
+        font-size: 2rem;
+    }
+
+    .meeting_text>span {
+        font-size: 1.1rem;
+        height: 50px;
+        line-height: 50px;
+        width: 65%;
+    }
+}
+
+@media (max-width: 1089px) {
+    .meeting_text>h2 {
+        font-size: 1.4rem;
+        width: 75%;
+    }
+
+    .therapySession_div {
+        width: 58%;
+    }
+
+    .therapySession_img {
+        width: 100%;
+    }
+}
+
+@media (max-width: 800px) {
+    .meeting_text>span {
+        font-size: 1rem;
+        height: 45px;
+        line-height: 45px;
+        width: 60%;
+    }
+
+    .meeting {
+        flex-direction: column;
+    }
+
+    .meeting_text>h2,
+    .meeting_text>span {
+        margin-left: 0px;
+    }
+
+    .meeting_text {
+        width: 100%;
+        height: 320px;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+    }
+
+    .therapySession_img {
+        height: 380px;
+    }
+
+    .therapySession_div {
+        width: 100%;
+    }
+}
+
+@media (max-width: 680px) {
+    .meeting_text>h2 {
+        font-size: 1.1rem;
+        width: 80%;
+    }
+
+
+
+}
+
+@media (max-width: 500px) {
+    .meeting_text>h2 {
+        font-size: 0.9rem;
+        width: 86%;
+    }
+
+
+}
+
+@media (max-width: 350px) {
+    .meeting_text>h2 {
+        font-size: 0.8rem;
+        width: 100%;
+    }
+  .meeting_text>span {
+        font-size: 0.9rem;
+        height: 45px;
+        line-height: 45px;
+        width: 100%;
+    }
+
+}

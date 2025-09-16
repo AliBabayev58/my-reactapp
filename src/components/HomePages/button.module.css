@@ -1,0 +1,109 @@
+.button {
+    padding: 1em 2em;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    letter-spacing: 5px;
+    text-transform: uppercase;
+    cursor: pointer;
+    color: #A57355;
+    transition: all 1000ms;
+    font-size: 15px;
+    position: relative;
+    overflow: hidden;
+    outline: 2px solid #A57355;
+    height: 50px;
+    transform: scale(0.9);
+}
+
+
+
+.small {
+    width: 27%;
+}
+
+.medium {
+    width: 36%;
+    margin-left: 23px;
+}
+
+.large {
+    width: 50%;
+}
+
+.button:hover {
+    color: #ffffff;
+    transform: scale(0.905);
+    outline: 2px solid #70bdca;
+    box-shadow: 4px 5px 17px -4px #268391;
+}
+
+.button::before {
+    content: "";
+    position: absolute;
+    left: -50px;
+    top: 0;
+    width: 0;
+    height: 100%;
+    background-color: #2c9caf;
+    transform: skewX(45deg);
+    z-index: -1;
+    transition: width 1000ms;
+}
+
+.button:hover::before {
+    width: 200%;
+}
+
+@media (max-width: 1403px) {
+    .medium {
+        width: 40%;
+    }
+
+}
+
+@media (max-width: 1235px) {
+    .medium {
+        width: 45%;
+        font-size: 0.8rem;
+    }
+
+}
+
+@media (max-width: 1150px) {
+    .medium {
+        width: 50%;
+    }
+
+}
+
+@media (max-width: 940px) {
+    .medium {
+        width: 78%;
+        font-size: 1rem;
+        padding: 1;
+    }
+
+}
+
+@media (max-width: 800px) {
+    .medium {
+        width: 100%;
+        font-size: 0.9rem;
+        margin-left: 0px;
+    }
+
+    .button {
+        font-size: 12px;
+        padding: 1.5em;
+        margin: auto;
+        text-align: center;
+        display: flex;
+    }
+}
+
+@media (max-width: 280px) {
+    .medium {
+        font-size: 0.7rem;
+    }
+}

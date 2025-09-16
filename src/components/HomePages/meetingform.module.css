@@ -1,0 +1,103 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.secMetting {
+    display: flex;
+    width: 80%;
+    background-color: #0C6DA5;
+    justify-content: center;
+    align-items: center;
+    margin: auto;
+    position: relative;
+    position: absolute;
+    bottom: 35px;
+    right: 151px;
+    position: fixed;
+    height: 600px;
+    z-index: 5;
+}
+
+.meetingImg {
+    width: 40%;
+
+}
+
+.text_form {
+    width: 60%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.meetingImg>img {
+    width: 100%;
+    height: 600px;
+    padding: 5px;
+    border-radius: 10px;
+}
+
+.meeting_form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    align-items: center;
+}
+
+.meeting_form>input {
+    height: 41px;
+    width: 52%;
+    padding-left: 15px;
+    background-color: #DFDFDF;
+    border: none;
+    border-radius: 3px;
+}
+
+.meeting_form>input:focus {
+    outline: 1px solid #20c997;
+}
+
+.form_x {
+    position: absolute;
+    top: 14px;
+    right: 30px;
+    font-size: 2rem;
+    color: #fff;
+    cursor: pointer;
+}
+
+
+
+.meeting_select {
+    width: 52%;
+    height: 41px;
+    padding-left: 15px;
+    border-radius: 3px;
+    border: none;
+    background-color: #DFDFDF;
+
+}
+
+.meeting_select>option {
+    background-color: #DFDFDF;
+    border: none;
+}
+
+
+.form_select {
+    width: 52%;
+    height: 150px;
+    background-color: #DFDFDF;
+    padding-left: 15px;
+    padding-top: 10px;
+}
+
+
+
+@media (max-width: 1150px) {
+ .secMetting{
+    height: 500px;
+ }
+}

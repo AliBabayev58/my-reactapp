@@ -1,0 +1,83 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.about {
+  display: flex;
+  flex-direction: column;
+  list-style-type: none;
+  gap: 26px;
+  background-color: #F6F6F6;
+  margin-top: 200px;
+}
+
+.about ul {
+  background-color: #fff;
+  width: 68%;
+  margin: auto;
+  list-style-type: none;
+  padding: 40px;
+  border-radius: 5px;
+}
+
+.about ul li {
+  border-bottom: 1px solid #E4EAF1;
+  padding: 9px 0px;
+  line-height: 25px;
+}
+
+.about ul li:last-of-type {
+  border: none;
+}
+
+.about ul li span {
+  font-weight: 900;
+  color: cadetblue;
+  margin-right: 7px;
+}
+
+.about ul p {
+  margin-bottom: 5px;
+  color: #2678D8;
+  font-weight: 700;
+  margin-left: -13px;
+}
+
+/* Mobil və tablet optimizasiyası */
+@media (max-width: 700px) {
+  .about ul li {
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .about ul li {
+    font-size: 0.8rem;
+  }
+
+  .about ul p {
+    font-size: 0.9rem;
+  }
+
+  .about ul {
+    width: 80%;
+    padding: 20px;
+  }
+}
+
+@media (max-width: 450px) {
+  .about ul li {
+    font-size: 0.8rem;
+  }
+
+  .about ul {
+    width: 85%;
+    padding: 10px;
+  }
+
+  .about ul p {
+    margin-left: 0;
+  }
+}

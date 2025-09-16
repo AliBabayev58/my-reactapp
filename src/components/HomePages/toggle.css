@@ -1,0 +1,6 @@
+@media (max-width: 310px) {
+    .accordion-item {
+        height: 250px;
+        overflow-x: scroll;
+    }
+}

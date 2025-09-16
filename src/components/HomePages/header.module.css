@@ -1,0 +1,438 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header {
+
+    display: flex;
+    align-items: center;
+    background-color: rgba(111, 104, 101, 0.5);
+    gap: 30px;
+    height: 100px;
+    padding: 0px 30px;
+    backdrop-filter: blur(60px);
+    border-radius: 26px;
+    position: absolute;
+    transform: translate(-50%, -50%);
+    left: 50%;
+    width: 87.6%;
+    top: 70px;
+    z-index: 1000;
+
+}
+
+.logo {
+    font-family: Dancing Script;
+    font-size: 1.8rem;
+}
+
+.image {
+    width: 90px;
+}
+
+.firstDiv {
+    display: flex;
+    align-items: center;
+    flex: 1;
+}
+
+.headerUl {
+    display: flex;
+    list-style: none;
+    justify-content: space-evenly;
+    width: 100%;
+}
+
+.li_1,
+.li_2,
+.li_3,
+.li_4,
+.li_5 {
+
+    height: 70px;
+    display: flex;
+    align-items: center;
+}
+
+.headerUl>li>a {
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+    transition: color 0.3s ease;
+    font-size: 1.1rem;
+}
+
+.headerUl>li>a:hover {
+    color: darkgreen;
+    transition: 1s;
+    font-weight: 900;
+}
+
+.navWrapper {
+    flex: 5;
+    display: flex;
+    justify-content: center;
+}
+
+
+.buttonWrapper {
+    flex: 1;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.menu {
+    display: none;
+}
+
+
+.cButton {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: #000;
+    font-weight: 700;
+    font-size: 16px;
+    text-decoration: none;
+    padding: 0.9em 1.6em;
+    cursor: pointer;
+    vertical-align: middle;
+    position: relative;
+    z-index: 1;
+    max-width: 220px;
+    height: 50px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex: 0 0 auto;
+}
+
+.cButtonGooey {
+    color: #06c8d9;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    border: 4px solid #06c8d9;
+    border-radius: 0;
+    position: relative;
+    transition: all 700ms ease;
+}
+
+.cButtonGooey .cButtonBlobs {
+    height: 100%;
+    overflow: hidden;
+    position: absolute;
+    top: 0;
+    left: 0;
+    bottom: -3px;
+    right: -1px;
+    z-index: -1;
+}
+
+.cButtonGooey .cButtonBlobs div {
+    background-color: #06c8d9;
+    width: 34%;
+    height: 100%;
+    border-radius: 100%;
+    position: absolute;
+    transform: scale(1.4) translateY(125%) translateZ(0);
+    transition: all 700ms ease;
+}
+
+.cButtonGooey .cButtonBlobs div:nth-child(1) {
+    left: -5%;
+}
+
+.cButtonGooey .cButtonBlobs div:nth-child(2) {
+    left: 30%;
+    transition-delay: 60ms;
+}
+
+.cButtonGooey .cButtonBlobs div:nth-child(3) {
+    left: 66%;
+    transition-delay: 25ms;
+}
+
+.cButtonGooey:hover {
+    color: #fff;
+}
+
+.cButtonGooey:hover .cButtonBlobs div {
+    transform: scale(1.4) translateY(0) translateZ(0);
+}
+
+
+
+
+.li_3 {
+    position: relative;
+}
+
+.add_ul {
+    display: none;
+    position: absolute;
+    top: 64px;
+    left: 0;
+    z-index: 1000;
+    background-color: #F3EBE6;
+    gap: 13px;
+    width: 270px;
+    height: 220px;
+    align-items: flex-start;
+    flex-direction: column;
+    list-style: none;
+    border-radius: 5px;
+    justify-content: unset;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+}
+
+.li_3:hover .add_ul {
+    display: flex;
+    gap: 18px;
+    padding: 0px 20px;
+    justify-content: center;
+
+}
+
+.add_ul>li {
+    height: auto;
+    width: 100%;
+}
+
+.add_ul>li>a {
+    background-color: #A67355;
+    display: block;
+    color: white;
+    text-decoration: none;
+    border-radius: 2px;
+    height: 34px;
+    line-height: 32px;
+    padding: 0px 9px;
+}
+
+
+
+
+
+.team_add {
+    display: none;
+    z-index: 1000;
+    background-color: #F3EBE6;
+    gap: 13px;
+    width: 270px;
+    height: 270px;
+    align-items: flex-start;
+    flex-direction: column;
+    list-style: none;
+    border-radius: 5px;
+    justify-content: unset;
+    position: absolute;
+    top: 80px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+    transition: all 0.3s ease-in-out;
+    transform: translateY(10px);
+}
+
+.li_2:hover .team_add {
+    display: flex;
+    padding: 15px;
+}
+
+.team_add>li>a {
+    text-decoration: none;
+}
+
+.team_add>li>a {
+    background-color: #A67355;
+    display: block;
+    color: white;
+    text-decoration: none;
+    border-radius: 2px;
+    height: 30px;
+    line-height: 30px;
+    padding: 0px 7px;
+    width: 230px;
+}
+
+.add_ul>li>a:hover,
+.team_add>li>a:hover {
+    background-color: #A67355;
+    color: #fff;
+    transform: scale(1.05);
+    transition: 0.8;
+}
+
+@media (max-width: 1465px) {
+    .image {
+        width: 75px;
+    }
+
+    .logo {
+        font-size: 1.7rem;
+    }
+
+    .headerUl>li>a {
+        font-size: 1rem;
+    }
+
+    .headerUl>li>a:hover {
+        font-weight: 800;
+    }
+
+    .cButton {
+        font-size: 14px;
+        max-width: 200px;
+        padding: 0.8em 1.4em;
+    }
+
+    .team_add>li>a {
+        width: 240px;
+    }
+}
+
+@media (max-width: 1305px) {
+    header {
+        gap: 20px;
+        padding: 0px 25px;
+        border-radius: 22px;
+    }
+
+    .headerUl {
+        justify-content: center;
+        gap: 25px;
+    }
+
+    .logo {
+        font-size: 1.6rem;
+    }
+
+    .headerUl>li>a {
+        font-size: 0.9rem;
+    }
+
+    .cButton {
+        max-width: 180px;
+        padding: 0.8em 1.2em;
+    }
+
+    .add_ul {
+        width: 240px;
+    }
+
+    .team_add>li>a {
+        width: 245px;
+    }
+}
+
+@media (max-width: 1236px) {
+    header {
+        gap: 10px;
+        padding: 0 20px;
+    }
+
+    .headerUl {
+        gap: 15px;
+    }
+
+    .cButton {
+        max-width: 150px;
+        padding: 0.8em 0.5em;
+    }
+
+    .team_add>li>a {
+        width: 225px;
+    }
+
+    .team_add {
+        width: 250px;
+    }
+
+    .add_ul {
+        width: 220px;
+    }
+
+    .add_ul>li>a {
+        padding: 0px 7px;
+    }
+}
+
+
+
+@media (max-width: 1128px) {
+    header {
+        gap: 15px;
+        padding: 0 20px;
+    }
+
+    .cButton {
+        max-width: 150px;
+        font-size: 0.8rem;
+    }
+
+    .headerUl {
+        gap: 22px;
+    }
+
+    .headerUl>li>a {
+        font-size: 0.8rem;
+    }
+}
+
+@media (max-width: 1084px) {
+    header {
+        width: 95%;
+    }
+}
+
+@media (max-width: 1000px) {
+    header {
+        justify-content: space-between;
+        padding: 0 20px;
+    }
+
+    .menu {
+        display: block;
+        font-size: 24px;
+        cursor: pointer;
+    }
+
+    .headerUl {
+        display: none;
+        position: absolute;
+        top: 100px;
+        left: 0;
+        width: 100%;
+        background-color: rgba(111, 104, 101, 0.95);
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    .headerUlActive {
+        display: flex !important;
+    }
+}
+
+@media (max-width: 470px) {
+    header {
+        padding: 0 10px;
+        gap: 12px;
+        width: 97%;
+        height: 85px;
+    }
+
+    .menu {
+        font-size: 18px;
+    }
+    .cButton{
+        max-width: 110px;
+        font-size: 0.5rem; 
+    }
+    .logo{
+        font-size: 1rem;
+    }
+    .image{
+        display: none;
+    }
+    
+}
